@@ -1,0 +1,67 @@
+{
+  "derived": {
+    "S_total": 4,
+    "T_steps": 1440,
+    "approx_required_powers": {
+      "dl_macro_m1_mean_gain_W": 0.01900601352046009,
+      "dl_macro_mean_load_mean_gain_W": 0.03385721888367994,
+      "dl_pico_mean_load_mean_gain_W": 0.011285739627893313,
+      "ul_macro_m1_mean_gain_W": 0.009359420647831544,
+      "ul_macro_mean_load_mean_gain_W": 0.011383495436629868,
+      "ul_pico_mean_load_mean_gain_W": 0.0037944984788766227
+    },
+    "expected_load_regime": {
+      "demand_arrival_process": "poisson",
+      "macro_dl_mean_users": 20.0,
+      "macro_ul_mean_users": 16.0,
+      "pico_dl_mean_users": 10.0,
+      "pico_ul_mean_users": 8.0,
+      "user_session_memory": false
+    },
+    "implied_required_snr": {
+      "dl_macro_m1": 0.05701804056138027,
+      "dl_macro_mean_load": 2.0314331330207964,
+      "dl_pico_mean_load": 2.0314331330207964,
+      "ul_macro_m1": 0.02552569267590421,
+      "ul_macro_mean_load": 0.49673434632566704,
+      "ul_pico_mean_load": 0.49673434632566704
+    },
+    "mean_total_dl_users": 50.0,
+    "mean_total_ul_users": 40.0,
+    "required_power_to_bound_ratios": {
+      "dl_macro_m1_over_Pbs_max": 0.0005939379225143778,
+      "dl_macro_mean_over_Pbs_max": 0.0010580380901149982,
+      "dl_pico_mean_over_Pbs_max": 0.00035267936337166604,
+      "ul_macro_m1_over_Pmt_max": 0.007799517206526287,
+      "ul_macro_mean_over_Pmt_max": 0.009486246197191557,
+      "ul_pico_mean_over_Pmt_max": 0.003162082065730519
+    },
+    "rough_bs_energy_envelope": {
+      "macro_total_power_est_W": 135.13542887553473,
+      "pico_total_power_est_W": 68.03385721888368,
+      "solar_mean_input_units": 1.2,
+      "solar_units": "W"
+    },
+    "rough_feasibility_envelope": "likely_easy_or_degenerate",
+    "rough_mt_energy_envelope": {
+      "mt_consume_threshold_proxy_J_per_step": 18.97572818028256,
+      "mt_harvest_mean_J_per_step": 70.0,
+      "mt_harvest_to_consume_ratio_proxy": 3.688922993360335,
+      "mt_harvest_units": "J_per_step"
+    },
+    "solar_to_macro_load_ratio_proxy": 0.008879980697772818
+  },
+  "errors": [],
+  "notes": [
+    "plot_profile is large; plot generation may be slow and produce many files.",
+    "optimizer_report_seed_sensitivity=True is most useful when optimizer_train_seeds and/or optimizer_val_seeds are provided.",
+    "For inversion-like policies, keeping auto-scale bounded away from 0 often improves search stability.",
+    "MT harvest may dominate MT consumption (proxy >3×); verify MT energy constraints are active in results.",
+    "BS activation may stay mostly ON in macro cells under current user thresholds unless queue-based sleeping becomes active."
+  ],
+  "warnings": [
+    "infeasible_frac_tol=0 is very strict for stochastic simulations.",
+    "DL QoS may be trivially easy at mean macro load (required BS power << Pbs_max). Outage/violation terms may become weakly informative.",
+    "UL QoS may be trivially easy at mean macro load (required MT power << Pmt_max). Outage/violation terms may become weakly informative."
+  ]
+}

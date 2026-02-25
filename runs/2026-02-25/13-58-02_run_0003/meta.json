@@ -1,0 +1,429 @@
+{
+  "config": {
+    "B_DL_macro": 10000000.0,
+    "B_DL_pico": 5000000.0,
+    "B_UL_macro": 11000000.0,
+    "B_UL_pico": 5500000.0,
+    "Delta_macro": 4.0,
+    "Delta_pico": 3.0,
+    "I": 60,
+    "J": 24,
+    "L_bar": 1000.0,
+    "N0": 4e-21,
+    "P_idle_macro": 15.0,
+    "P_idle_pico": 8.0,
+    "P_support_macro": 120.0,
+    "P_support_pico": 60.0,
+    "Pbs_max": 32.0,
+    "Pbs_min": 1.0,
+    "Pmt_max": 1.2,
+    "Pmt_min": 0.01,
+    "RDL_min": 800000.0,
+    "RUL_min": 400000.0,
+    "S_pico": 3,
+    "a": 2.0,
+    "alpha_m": 0.3,
+    "b": 0.7,
+    "batt_cost": 0.15,
+    "beta_m": 1e-08,
+    "bs_batt_charge_limit_W": 300.0,
+    "bs_batt_discharge_limit_W": 300.0,
+    "bs_batt_init": 2000.0,
+    "bs_batt_max": 6500.0,
+    "bs_init_active": true,
+    "bs_min_down_steps": 1,
+    "bs_min_up_steps": 1,
+    "bs_sleep_queue_threshold": 0.25,
+    "bs_sleep_user_threshold": 0.25,
+    "bs_startup_cost": 0.0,
+    "bs_startup_delay_steps": 0,
+    "bs_wake_queue_threshold": 1.0,
+    "bs_wake_user_threshold": 1.0,
+    "ch_gain_mean_macro": 1.2e-13,
+    "ch_gain_mean_pico": 3.6e-13,
+    "demand_arrival_process": "poisson",
+    "diagnostics_enable": true,
+    "diagnostics_save_run_json": true,
+    "diagnostics_warning_preview_limit": 50,
+    "dl_vrate_tol": 0.001,
+    "enable_bs_activation_logic": false,
+    "enable_queue_dynamics": false,
+    "export_svg": false,
+    "grid_charge_enable": false,
+    "grid_charge_max_W": 0.0,
+    "grid_charge_price_threshold": 2.0,
+    "grid_charge_target_soc_frac": 0.8,
+    "grid_cost": 2.5,
+    "grid_tariff_24": [
+      2.1,
+      2.05,
+      2.0,
+      2.0,
+      2.05,
+      2.1,
+      2.3,
+      2.4,
+      2.5,
+      2.5,
+      2.45,
+      2.4,
+      2.4,
+      2.45,
+      2.5,
+      2.6,
+      2.8,
+      2.9,
+      2.85,
+      2.7,
+      2.5,
+      2.3,
+      2.2,
+      2.15
+    ],
+    "infeasible_frac_tol": 0.0,
+    "kappa": 60.0,
+    "mode": "optimize",
+    "mt_E_init_mean": 70000.0,
+    "mt_E_init_std": 8000.0,
+    "mt_E_max": 130000.0,
+    "mt_Emax": 55000.0,
+    "mt_Emin": 8000.0,
+    "mt_harvest_mean": 70.0,
+    "mt_harvest_std": 35.0,
+    "mt_harvest_units": "J_per_step",
+    "mu_charge": 0.9,
+    "optimizer_adaptive_refine": true,
+    "optimizer_adaptive_refine_shrink": 0.35,
+    "optimizer_adaptive_refine_top_k": 10,
+    "optimizer_cache_enable": true,
+    "optimizer_cache_round_decimals": 10,
+    "optimizer_parallel_enable": false,
+    "optimizer_parallel_workers": 0,
+    "optimizer_prune_checkpoints": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "optimizer_prune_enable": false,
+    "optimizer_prune_penalized_score_factor": 5.0,
+    "optimizer_prune_violation_hard_cap": 1.0,
+    "optimizer_report_seed_sensitivity": true,
+    "optimizer_sampling_strategy": "random",
+    "optimizer_stage2_enable": true,
+    "optimizer_stage2_shrink": 0.25,
+    "optimizer_stage2_top_k": 8,
+    "optimizer_stage2_trials": 40,
+    "optimizer_stop_early": true,
+    "optimizer_tol": 1e-06,
+    "optimizer_train_seeds": null,
+    "optimizer_trials": 200,
+    "optimizer_val_seeds": null,
+    "optimizer_validate_top_k": 5,
+    "optimizer_validation_mode": "mean_worst",
+    "optimizer_w_dl": 180000.0,
+    "optimizer_w_inf": 5000000.0,
+    "optimizer_w_out": 300000.0,
+    "optimizer_w_ul": 180000.0,
+    "outage_estimator": "empirical",
+    "outage_ewma_alpha": 0.05,
+    "outage_mode": "composite",
+    "outage_tol": 0.0,
+    "outage_window": 60,
+    "output_time_first": false,
+    "phi_discharge": 0.9,
+    "plot_add_degeneracy_flags": true,
+    "plot_annotations": "all",
+    "plot_conditional_histograms": true,
+    "plot_log_hist_y": false,
+    "plot_mode": "thesis_clean",
+    "plot_profile": "exhaustive",
+    "plot_shade_infeasible_periods": true,
+    "policy_bs": "threshold_uniform",
+    "policy_diagnostics_enable": true,
+    "policy_enable_activation_actions": true,
+    "policy_mt": "threshold_uniform",
+    "policy_two_stage_enable": true,
+    "preset": "Energy-Starved Network",
+    "queue_demand_multiplier": 1.0,
+    "queue_drop_enable": true,
+    "queue_max_dl": 1000000000.0,
+    "queue_max_ul": 1000000000.0,
+    "queue_service_efficiency": 1.0,
+    "save_level": "standard",
+    "seed": 146,
+    "solar_cost": 0.2,
+    "solar_mean": 1.2,
+    "solar_std": 0.6,
+    "solar_units": "W",
+    "strict_engine_mode": false,
+    "theta": 0.7,
+    "ul_vrate_tol": 0.01,
+    "user_burst_multiplier": 1.0,
+    "user_burst_prob": 0.0,
+    "user_session_memory": false,
+    "user_session_stay_prob": 0.0,
+    "users_mean_macro_dl": 20.0,
+    "users_mean_macro_ul": 16.0,
+    "users_mean_pico_dl": 10.0,
+    "users_mean_pico_ul": 8.0,
+    "x": 0.8,
+    "y": 0.2,
+    "zeta": 0.25
+  },
+  "engine_warnings": [
+    {
+      "code": "constant_timeseries_metric",
+      "message": "PD_est appears constant to machine precision.",
+      "metric": "PD_est"
+    },
+    {
+      "code": "constant_timeseries_metric",
+      "message": "active_fraction_t appears constant to machine precision.",
+      "metric": "active_fraction_t"
+    }
+  ],
+  "optimizer": {
+    "best_feasible_found": true,
+    "best_objective": 105729740.80669948,
+    "best_penalized": 105729740.80669948,
+    "derived_trial_summary": {
+      "best_feasible_found": true,
+      "best_feasible_penalized_score": 105729740.80669948,
+      "best_feasible_raw_objective": 105729740.80669948,
+      "best_feasible_trial_index": null,
+      "best_near_feasible_distance": null,
+      "best_near_feasible_trial_index": null,
+      "constraint_feasibility_rates": {
+        "dl": null,
+        "infeasible_fraction": null,
+        "outage": null,
+        "overall": 0.035,
+        "ul": null
+      },
+      "feasible_count": 7,
+      "feasible_rate": 0.035,
+      "n_trials": 200,
+      "near_feasible_distance_stats": {
+        "max": null,
+        "mean": null,
+        "min": null,
+        "p05": null,
+        "p50": null,
+        "p95": null
+      },
+      "penalized_score_stats": {
+        "max": 132875077.26045519,
+        "mean": 120161329.97761051,
+        "min": 105729740.80669948,
+        "p05": 109719467.13919248,
+        "p50": 120799235.13159981,
+        "p95": 131012810.49827002
+      },
+      "raw_objective_stats": {
+        "max": 131265034.21946287,
+        "mean": 118818326.50538827,
+        "min": 105471100.98963492,
+        "p05": 108219987.9725258,
+        "p50": 119505213.24040961,
+        "p95": 129603261.88715892
+      }
+    },
+    "n_trials": 200,
+    "n_trials_observed": 200,
+    "n_trials_saved": 0,
+    "selected": "best_feasible",
+    "selected_feasible": true,
+    "selected_score": 105729740.80669948,
+    "trial_reporting_schema": "normalized_v1",
+    "trials_file": null
+  },
+  "policy_params": {
+    "bs.thr_margin_add": 1.1658360139991133,
+    "bs.thr_margin_mult": 1.7584542885514143,
+    "bs.u_floor": 0.0004674631034053522,
+    "mt.thr_margin_add": 0.5770609740039895,
+    "mt.thr_margin_mult": 1.7577261348010613,
+    "mt.u_floor": 0.14790254076198175
+  },
+  "policy_params_bs": {
+    "thr_margin_add": 1.1658360139991133,
+    "thr_margin_mult": 1.7584542885514143,
+    "u_floor": 0.0004674631034053522
+  },
+  "policy_params_mt": {
+    "thr_margin_add": 0.5770609740039895,
+    "thr_margin_mult": 1.7577261348010613,
+    "u_floor": 0.14790254076198175
+  },
+  "run_diagnostics": {
+    "activation_logic_enabled": false,
+    "bs_activation_params": {
+      "min_down_steps": 1,
+      "min_up_steps": 1,
+      "sleep_queue_threshold": 0.25,
+      "sleep_user_threshold": 0.25,
+      "startup_cost": 0.0,
+      "startup_delay_steps": 0,
+      "wake_queue_threshold": 1.0,
+      "wake_user_threshold": 1.0
+    },
+    "clipping_counters": {
+      "bs_battery_clipped_high_count": 0,
+      "bs_battery_clipped_low_count": 0,
+      "mt_energy_clipped_high_count": 0,
+      "mt_energy_clipped_low_count": 0
+    },
+    "constraint_binding_rates": {
+      "bs_battery_empty_t_rate": 1.0,
+      "bs_battery_full_t_rate": 0.0,
+      "bs_not_all_active_t_rate": 0.0,
+      "bs_not_all_capable_t_rate": 0.0,
+      "dl_rate_violation_any_t_rate": 0.0,
+      "infeasible_threshold_t_rate": 0.0,
+      "mt_energy_deficit_t_rate": 0.0,
+      "outage_above_target_t_rate": 0.0,
+      "outage_event_t_rate": 0.0,
+      "ul_rate_violation_any_t_rate": 0.0
+    },
+    "outage_estimator": "empirical",
+    "outage_ewma_alpha": 0.05,
+    "outage_mode": "composite",
+    "outage_window": 60,
+    "policy_integration": {
+      "bs_policy_activation_diag_samples": [
+        {
+          "activation_fraction": 1.0,
+          "activation_rule": "legacy_demand_or_users_or_thr",
+          "t": 0
+        },
+        {
+          "activation_fraction": 1.0,
+          "activation_rule": "legacy_demand_or_users_or_thr",
+          "t": 1
+        },
+        {
+          "activation_fraction": 1.0,
+          "activation_rule": "legacy_demand_or_users_or_thr",
+          "t": 2
+        },
+        {
+          "activation_fraction": 1.0,
+          "activation_rule": "legacy_demand_or_users_or_thr",
+          "t": 3
+        },
+        {
+          "activation_fraction": 1.0,
+          "activation_rule": "legacy_demand_or_users_or_thr",
+          "t": 4
+        },
+        {
+          "activation_fraction": 1.0,
+          "activation_rule": "legacy_demand_or_users_or_thr",
+          "t": 360
+        },
+        {
+          "activation_fraction": 1.0,
+          "activation_rule": "legacy_demand_or_users_or_thr",
+          "t": 720
+        },
+        {
+          "activation_fraction": 1.0,
+          "activation_rule": "legacy_demand_or_users_or_thr",
+          "t": 1080
+        },
+        {
+          "activation_fraction": 1.0,
+          "activation_rule": "legacy_demand_or_users_or_thr",
+          "t": 1439
+        }
+      ],
+      "bs_policy_power_diag_samples": [
+        {
+          "post_activation_zero_fraction": 0.0,
+          "power_clip_frac_max": 0.0,
+          "power_clip_frac_min": 0.0,
+          "t": 0
+        },
+        {
+          "post_activation_zero_fraction": 0.0,
+          "power_clip_frac_max": 0.0,
+          "power_clip_frac_min": 0.0,
+          "t": 1
+        },
+        {
+          "post_activation_zero_fraction": 0.0,
+          "power_clip_frac_max": 0.0,
+          "power_clip_frac_min": 0.0,
+          "t": 2
+        },
+        {
+          "post_activation_zero_fraction": 0.0,
+          "power_clip_frac_max": 0.0,
+          "power_clip_frac_min": 0.0,
+          "t": 3
+        },
+        {
+          "post_activation_zero_fraction": 0.0,
+          "power_clip_frac_max": 0.0,
+          "power_clip_frac_min": 0.0,
+          "t": 4
+        },
+        {
+          "post_activation_zero_fraction": 0.0,
+          "power_clip_frac_max": 0.0,
+          "power_clip_frac_min": 0.0,
+          "t": 360
+        },
+        {
+          "post_activation_zero_fraction": 0.0,
+          "power_clip_frac_max": 0.0,
+          "power_clip_frac_min": 0.0,
+          "t": 720
+        },
+        {
+          "post_activation_zero_fraction": 0.0,
+          "power_clip_frac_max": 0.0,
+          "power_clip_frac_min": 0.0,
+          "t": 1080
+        },
+        {
+          "post_activation_zero_fraction": 0.0,
+          "power_clip_frac_max": 0.0,
+          "power_clip_frac_min": 0.0,
+          "t": 1439
+        }
+      ],
+      "choose_action_available": true
+    },
+    "queue_dynamics_enabled": false,
+    "sanity": {
+      "active_fraction_unique_values": 1,
+      "legacy_ul_energy_outage_mean": 0.0,
+      "mean_active_fraction": 1.0,
+      "mean_capable_fraction": 1.0,
+      "outage_event_rate": 0.0,
+      "pd_est_mean": 0.0,
+      "pd_est_unique_values": 1,
+      "queue_dl_mean": 430764050000.0,
+      "queue_ul_mean": 173189091666.66666
+    },
+    "warning_counts": {
+      "constant_timeseries_metric": 2
+    },
+    "warnings_preview": [
+      {
+        "code": "constant_timeseries_metric",
+        "message": "PD_est appears constant to machine precision.",
+        "metric": "PD_est"
+      },
+      {
+        "code": "constant_timeseries_metric",
+        "message": "active_fraction_t appears constant to machine precision.",
+        "metric": "active_fraction_t"
+      }
+    ]
+  },
+  "save_level": "standard",
+  "saved_at": "2026-02-25T13:58:02",
+  "schema_version": "2.8.0"
+}

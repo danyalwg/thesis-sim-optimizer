@@ -1,0 +1,114 @@
+{
+  "__comment__": [
+    "Solar-Rich Network (Fixed)",
+    "Purpose: Show cost reduction and strong feasibility when solar and storage are abundant.",
+    "Fixes:",
+    "  - MT harvest raised enough that outage becomes easy to satisfy.",
+    "Expected outcome:",
+    "  - Lower grid energy usage, low outage, strong feasibility."
+  ],
+  "preset": "Solar-Rich Network (Fixed)",
+  "mode": "optimize",
+
+  "optimizer_trials": 250,
+  "optimizer_stop_early": true,
+  "optimizer_tol": 1e-06,
+  "optimizer_w_dl": 100000.0,
+  "optimizer_w_ul": 100000.0,
+  "optimizer_w_out": 220000.0,
+
+  "J": 24,
+  "I": 60,
+  "kappa": 60.0,
+  "solar_units": "W",
+  "mt_harvest_units": "J_per_step",
+
+  "S_pico": 3,
+
+  "B_DL_macro": 10000000.0,
+  "B_UL_macro": 11000000.0,
+  "B_DL_pico": 5000000.0,
+  "B_UL_pico": 5500000.0,
+
+  "N0": 4e-21,
+  "ch_gain_mean_macro": 1.5e-13,
+  "ch_gain_mean_pico": 4.8e-13,
+
+  "RDL_min": 1200000.0,
+  "RUL_min": 600000.0,
+  "zeta": 0.12,
+
+  "P_support_macro": 120.0,
+  "Delta_macro": 4.0,
+  "P_idle_macro": 15.0,
+
+  "P_support_pico": 60.0,
+  "Delta_pico": 3.0,
+  "P_idle_pico": 8.0,
+
+  "theta": 0.7,
+  "alpha_m": 0.3,
+  "beta_m": 1e-08,
+
+  "mt_E_init_mean": 70000.0,
+  "mt_E_init_std": 7000.0,
+  "mt_E_max": 140000.0,
+  "mt_Emin": 8000.0,
+
+  "mt_harvest_mean": 120.0,
+  "mt_harvest_std": 35.0,
+
+  "x": 0.8,
+  "y": 0.2,
+  "a": 2.0,
+  "b": 0.7,
+  "L_bar": 1000.0,
+
+  "users_mean_macro_dl": 22.0,
+  "users_mean_macro_ul": 16.0,
+  "users_mean_pico_dl": 12.0,
+  "users_mean_pico_ul": 10.0,
+
+  "policy_bs": "threshold_uniform",
+  "policy_mt": "threshold_uniform",
+
+  "Pbs_min": 1.0,
+  "Pbs_max": 40.0,
+  "Pmt_min": 0.01,
+  "Pmt_max": 1.6,
+
+  "bs_batt_init": 15000.0,
+  "bs_batt_max": 30000.0,
+
+  "bs_batt_charge_limit_W": 300.0,
+  "bs_batt_discharge_limit_W": 300.0,
+
+  "solar_mean": 16.0,
+  "solar_std": 4.0,
+
+  "grid_cost": 1.2,
+  "solar_cost": 0.05,
+  "batt_cost": 0.08,
+
+  "grid_charge_enable": true,
+  "grid_charge_price_threshold": 1.05,
+  "grid_charge_target_soc_frac": 0.9,
+  "grid_charge_max_W": 150.0,
+  "grid_tariff_24": [
+    0.90, 0.90, 0.90, 0.90, 0.95, 1.00,
+    1.10, 1.20, 1.25, 1.25, 1.20, 1.10,
+    1.05, 1.10, 1.20, 1.30, 1.45, 1.55,
+    1.50, 1.35, 1.20, 1.05, 0.95, 0.90
+  ],
+
+  "mu_charge": 0.9,
+  "phi_discharge": 0.9,
+
+  "optimizer_stage2_enable": true,
+  "optimizer_stage2_top_k": 6,
+  "optimizer_stage2_trials": 25,
+  "optimizer_stage2_shrink": 0.25,
+
+  "export_svg": false,
+  "seed": 2
+}

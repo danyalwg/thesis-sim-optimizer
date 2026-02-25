@@ -1,0 +1,626 @@
+{
+  "generated_at": "2026-02-25T07:39:27",
+  "plot_annotations": "all",
+  "plot_mode": "distribution_analysis",
+  "plot_profile": "exhaustive",
+  "plots": [
+    {
+      "category": "Overview",
+      "description": "Fraction of active base stations over time.",
+      "file": "plots\\overview\\active_base_station_fraction_over_time.png",
+      "files_html": [],
+      "files_png": [
+        "overview\\active_base_station_fraction_over_time.png"
+      ],
+      "format": "png",
+      "id": "active_base_station_fraction_over_time",
+      "kind": "time_series",
+      "primary_html": null,
+      "primary_png": "overview/active_base_station_fraction_over_time.png",
+      "title": "Active base station fraction over time"
+    },
+    {
+      "category": "Constraints",
+      "description": "Binary indicator for any DL violation each time step.",
+      "file": "plots\\constraints\\any_downlink_minimum_rate_violation_over_time.png",
+      "files_html": [],
+      "files_png": [
+        "constraints\\any_downlink_minimum_rate_violation_over_time.png"
+      ],
+      "format": "png",
+      "id": "any_downlink_minimum_rate_violation_over_time",
+      "kind": "time_series",
+      "primary_html": null,
+      "primary_png": "constraints/any_downlink_minimum_rate_violation_over_time.png",
+      "title": "Any downlink minimum-rate violation over time"
+    },
+    {
+      "category": "Constraints",
+      "description": "Binary indicator for any infeasibility each time step.",
+      "file": "plots\\constraints\\any_infeasibility_over_time.png",
+      "files_html": [],
+      "files_png": [
+        "constraints\\any_infeasibility_over_time.png"
+      ],
+      "format": "png",
+      "id": "any_infeasibility_over_time",
+      "kind": "time_series",
+      "primary_html": null,
+      "primary_png": "constraints/any_infeasibility_over_time.png",
+      "title": "Any infeasibility over time"
+    },
+    {
+      "category": "Constraints",
+      "description": "Binary indicator for any UL violation each time step.",
+      "file": "plots\\constraints\\any_uplink_minimum_rate_violation_over_time.png",
+      "files_html": [],
+      "files_png": [
+        "constraints\\any_uplink_minimum_rate_violation_over_time.png"
+      ],
+      "format": "png",
+      "id": "any_uplink_minimum_rate_violation_over_time",
+      "kind": "time_series",
+      "primary_html": null,
+      "primary_png": "constraints/any_uplink_minimum_rate_violation_over_time.png",
+      "title": "Any uplink minimum-rate violation over time"
+    },
+    {
+      "category": "Power",
+      "description": "BS transmit power over time.",
+      "file": "plots\\power\\base_station_transmit_power_over_time.png",
+      "files_html": [],
+      "files_png": [
+        "power\\base_station_transmit_power_over_time.png"
+      ],
+      "format": "png",
+      "id": "base_station_transmit_power_over_time",
+      "kind": "time_series",
+      "primary_html": null,
+      "primary_png": "power/base_station_transmit_power_over_time.png",
+      "title": "Base station transmit power over time"
+    },
+    {
+      "category": "Overview",
+      "description": "Per-step cost over time.",
+      "file": "plots\\overview\\cost_per_time_step_over_time.png",
+      "files_html": [],
+      "files_png": [
+        "overview\\cost_per_time_step_over_time.png"
+      ],
+      "format": "png",
+      "id": "cost_per_time_step_over_time",
+      "kind": "time_series",
+      "primary_html": null,
+      "primary_png": "overview/cost_per_time_step_over_time.png",
+      "title": "Cost per time step over time"
+    },
+    {
+      "category": "Overview",
+      "description": "Scatter of per-step cost versus active BS fraction.",
+      "file": "plots\\overview\\cost_vs_active_base_station_fraction.png",
+      "files_html": [],
+      "files_png": [
+        "overview\\cost_vs_active_base_station_fraction.png"
+      ],
+      "format": "png",
+      "id": "cost_vs_active_base_station_fraction",
+      "kind": "scatter",
+      "primary_html": null,
+      "primary_png": "overview/cost_vs_active_base_station_fraction.png",
+      "title": "Cost versus active base station fraction"
+    },
+    {
+      "category": "Overview",
+      "description": "Cumulative cost.",
+      "file": "plots\\overview\\cumulative_cost_over_time.png",
+      "files_html": [],
+      "files_png": [
+        "overview\\cumulative_cost_over_time.png"
+      ],
+      "format": "png",
+      "id": "cumulative_cost_over_time",
+      "kind": "time_series",
+      "primary_html": null,
+      "primary_png": "overview/cumulative_cost_over_time.png",
+      "title": "Cumulative cost over time"
+    },
+    {
+      "category": "Overview",
+      "description": "Histogram of active fraction.",
+      "file": "plots\\overview\\distribution_of_active_base_station_fraction.png",
+      "files_html": [],
+      "files_png": [
+        "overview\\distribution_of_active_base_station_fraction.png"
+      ],
+      "format": "png",
+      "id": "distribution_of_active_base_station_fraction",
+      "kind": "distribution",
+      "primary_html": null,
+      "primary_png": "overview/distribution_of_active_base_station_fraction.png",
+      "title": "Distribution of active base station fraction"
+    },
+    {
+      "category": "Power",
+      "description": "BS transmit power histogram.",
+      "file": "plots\\power\\distribution_of_base_station_transmit_power.png",
+      "files_html": [],
+      "files_png": [
+        "power\\distribution_of_base_station_transmit_power.png"
+      ],
+      "format": "png",
+      "id": "distribution_of_base_station_transmit_power",
+      "kind": "distribution",
+      "primary_html": null,
+      "primary_png": "power/distribution_of_base_station_transmit_power.png",
+      "title": "Distribution of base station transmit power"
+    },
+    {
+      "category": "Overview",
+      "description": "Histogram of per-step costs.",
+      "file": "plots\\overview\\distribution_of_cost_per_time_step.png",
+      "files_html": [],
+      "files_png": [
+        "overview\\distribution_of_cost_per_time_step.png"
+      ],
+      "format": "png",
+      "id": "distribution_of_cost_per_time_step",
+      "kind": "distribution",
+      "primary_html": null,
+      "primary_png": "overview/distribution_of_cost_per_time_step.png",
+      "title": "Distribution of cost per time step"
+    },
+    {
+      "category": "Channels",
+      "description": "Histogram of downlink channel gains.",
+      "file": "plots\\channels\\distribution_of_downlink_channel_gain.png",
+      "files_html": [],
+      "files_png": [
+        "channels\\distribution_of_downlink_channel_gain.png"
+      ],
+      "format": "png",
+      "id": "distribution_of_downlink_channel_gain",
+      "kind": "distribution",
+      "primary_html": null,
+      "primary_png": "channels/distribution_of_downlink_channel_gain.png",
+      "title": "Distribution of downlink channel gain"
+    },
+    {
+      "category": "Throughput",
+      "description": "DL throughput histogram with conditional variants.",
+      "file": "plots\\throughput\\distribution_of_downlink_throughput.png",
+      "files_html": [],
+      "files_png": [
+        "throughput\\distribution_of_downlink_throughput.png"
+      ],
+      "format": "png",
+      "id": "distribution_of_downlink_throughput",
+      "kind": "distribution",
+      "primary_html": null,
+      "primary_png": "throughput/distribution_of_downlink_throughput.png",
+      "title": "Distribution of downlink throughput"
+    },
+    {
+      "category": "Throughput",
+      "description": "DL margin histogram with conditional variants.",
+      "file": "plots\\throughput\\distribution_of_downlink_throughput_margin.png",
+      "files_html": [],
+      "files_png": [
+        "throughput\\distribution_of_downlink_throughput_margin.png"
+      ],
+      "format": "png",
+      "id": "distribution_of_downlink_throughput_margin",
+      "kind": "distribution",
+      "primary_html": null,
+      "primary_png": "throughput/distribution_of_downlink_throughput_margin.png",
+      "title": "Distribution of downlink throughput margin"
+    },
+    {
+      "category": "Load",
+      "description": "DL users histogram.",
+      "file": "plots\\load\\distribution_of_downlink_users_per_base_station.png",
+      "files_html": [],
+      "files_png": [
+        "load\\distribution_of_downlink_users_per_base_station.png"
+      ],
+      "format": "png",
+      "id": "distribution_of_downlink_users_per_base_station",
+      "kind": "distribution",
+      "primary_html": null,
+      "primary_png": "load/distribution_of_downlink_users_per_base_station.png",
+      "title": "Distribution of downlink users per base station"
+    },
+    {
+      "category": "Outage",
+      "description": "Outage estimate histogram.",
+      "file": "plots\\outage\\distribution_of_estimated_outage_probability.png",
+      "files_html": [],
+      "files_png": [
+        "outage\\distribution_of_estimated_outage_probability.png"
+      ],
+      "format": "png",
+      "id": "distribution_of_estimated_outage_probability",
+      "kind": "distribution",
+      "primary_html": null,
+      "primary_png": "outage/distribution_of_estimated_outage_probability.png",
+      "title": "Distribution of estimated outage probability"
+    },
+    {
+      "category": "Mobile Terminal",
+      "description": "MT residual energy histogram.",
+      "file": "plots\\mobile_terminal\\distribution_of_mobile_terminal_residual_energy.png",
+      "files_html": [],
+      "files_png": [
+        "mobile_terminal\\distribution_of_mobile_terminal_residual_energy.png"
+      ],
+      "format": "png",
+      "id": "distribution_of_mobile_terminal_residual_energy",
+      "kind": "distribution",
+      "primary_html": null,
+      "primary_png": "mobile_terminal/distribution_of_mobile_terminal_residual_energy.png",
+      "title": "Distribution of mobile terminal residual energy"
+    },
+    {
+      "category": "Power",
+      "description": "MT transmit power histogram.",
+      "file": "plots\\power\\distribution_of_mobile_terminal_transmit_power.png",
+      "files_html": [],
+      "files_png": [
+        "power\\distribution_of_mobile_terminal_transmit_power.png"
+      ],
+      "format": "png",
+      "id": "distribution_of_mobile_terminal_transmit_power",
+      "kind": "distribution",
+      "primary_html": null,
+      "primary_png": "power/distribution_of_mobile_terminal_transmit_power.png",
+      "title": "Distribution of mobile terminal transmit power"
+    },
+    {
+      "category": "Outage",
+      "description": "Outage margin histogram.",
+      "file": "plots\\outage\\distribution_of_outage_margin.png",
+      "files_html": [],
+      "files_png": [
+        "outage\\distribution_of_outage_margin.png"
+      ],
+      "format": "png",
+      "id": "distribution_of_outage_margin",
+      "kind": "distribution",
+      "primary_html": null,
+      "primary_png": "outage/distribution_of_outage_margin.png",
+      "title": "Distribution of outage margin"
+    },
+    {
+      "category": "Channels",
+      "description": "Histogram of uplink channel gains.",
+      "file": "plots\\channels\\distribution_of_uplink_channel_gain.png",
+      "files_html": [],
+      "files_png": [
+        "channels\\distribution_of_uplink_channel_gain.png"
+      ],
+      "format": "png",
+      "id": "distribution_of_uplink_channel_gain",
+      "kind": "distribution",
+      "primary_html": null,
+      "primary_png": "channels/distribution_of_uplink_channel_gain.png",
+      "title": "Distribution of uplink channel gain"
+    },
+    {
+      "category": "Throughput",
+      "description": "UL throughput histogram with conditional variants.",
+      "file": "plots\\throughput\\distribution_of_uplink_throughput.png",
+      "files_html": [],
+      "files_png": [
+        "throughput\\distribution_of_uplink_throughput.png"
+      ],
+      "format": "png",
+      "id": "distribution_of_uplink_throughput",
+      "kind": "distribution",
+      "primary_html": null,
+      "primary_png": "throughput/distribution_of_uplink_throughput.png",
+      "title": "Distribution of uplink throughput"
+    },
+    {
+      "category": "Throughput",
+      "description": "UL margin histogram with conditional variants.",
+      "file": "plots\\throughput\\distribution_of_uplink_throughput_margin.png",
+      "files_html": [],
+      "files_png": [
+        "throughput\\distribution_of_uplink_throughput_margin.png"
+      ],
+      "format": "png",
+      "id": "distribution_of_uplink_throughput_margin",
+      "kind": "distribution",
+      "primary_html": null,
+      "primary_png": "throughput/distribution_of_uplink_throughput_margin.png",
+      "title": "Distribution of uplink throughput margin"
+    },
+    {
+      "category": "Load",
+      "description": "UL users histogram.",
+      "file": "plots\\load\\distribution_of_uplink_users_per_base_station.png",
+      "files_html": [],
+      "files_png": [
+        "load\\distribution_of_uplink_users_per_base_station.png"
+      ],
+      "format": "png",
+      "id": "distribution_of_uplink_users_per_base_station",
+      "kind": "distribution",
+      "primary_html": null,
+      "primary_png": "load/distribution_of_uplink_users_per_base_station.png",
+      "title": "Distribution of uplink users per base station"
+    },
+    {
+      "category": "Channels",
+      "description": "Macro and mean pico downlink channel gain.",
+      "file": "plots\\channels\\downlink_channel_gain_over_time.png",
+      "files_html": [],
+      "files_png": [
+        "channels\\downlink_channel_gain_over_time.png"
+      ],
+      "format": "png",
+      "id": "downlink_channel_gain_over_time",
+      "kind": "time_series",
+      "primary_html": null,
+      "primary_png": "channels/downlink_channel_gain_over_time.png",
+      "title": "Downlink channel gain over time"
+    },
+    {
+      "category": "Throughput",
+      "description": "DL throughput over time.",
+      "file": "plots\\throughput\\downlink_throughput_over_time.png",
+      "files_html": [],
+      "files_png": [
+        "throughput\\downlink_throughput_over_time.png"
+      ],
+      "format": "png",
+      "id": "downlink_throughput_over_time",
+      "kind": "time_series",
+      "primary_html": null,
+      "primary_png": "throughput/downlink_throughput_over_time.png",
+      "title": "Downlink throughput over time"
+    },
+    {
+      "category": "Load",
+      "description": "DL users over time.",
+      "file": "plots\\load\\downlink_users_per_base_station_over_time.png",
+      "files_html": [],
+      "files_png": [
+        "load\\downlink_users_per_base_station_over_time.png"
+      ],
+      "format": "png",
+      "id": "downlink_users_per_base_station_over_time",
+      "kind": "time_series",
+      "primary_html": null,
+      "primary_png": "load/downlink_users_per_base_station_over_time.png",
+      "title": "Downlink users per base station over time"
+    },
+    {
+      "category": "Outage",
+      "description": "Outage estimate over time with target and optional uncertainty curves.",
+      "file": "plots\\outage\\estimated_outage_probability_over_time.png",
+      "files_html": [],
+      "files_png": [
+        "outage\\estimated_outage_probability_over_time.png"
+      ],
+      "format": "png",
+      "id": "estimated_outage_probability_over_time",
+      "kind": "time_series",
+      "primary_html": null,
+      "primary_png": "outage/estimated_outage_probability_over_time.png",
+      "title": "Estimated outage probability over time"
+    },
+    {
+      "category": "Outage",
+      "description": "Residual energy and required threshold overlay.",
+      "file": "plots\\outage\\mobile_energy_vs_required_energy_threshold.png",
+      "files_html": [],
+      "files_png": [
+        "outage\\mobile_energy_vs_required_energy_threshold.png"
+      ],
+      "format": "png",
+      "id": "mobile_energy_vs_required_energy_threshold",
+      "kind": "time_series",
+      "primary_html": null,
+      "primary_png": "outage/mobile_energy_vs_required_energy_threshold.png",
+      "title": "Mobile terminal energy versus required energy threshold"
+    },
+    {
+      "category": "Mobile Terminal",
+      "description": "MT residual energy over time.",
+      "file": "plots\\mobile_terminal\\mobile_terminal_residual_energy_over_time.png",
+      "files_html": [],
+      "files_png": [
+        "mobile_terminal\\mobile_terminal_residual_energy_over_time.png"
+      ],
+      "format": "png",
+      "id": "mobile_terminal_residual_energy_over_time",
+      "kind": "time_series",
+      "primary_html": null,
+      "primary_png": "mobile_terminal/mobile_terminal_residual_energy_over_time.png",
+      "title": "Mobile terminal residual energy over time"
+    },
+    {
+      "category": "Power",
+      "description": "MT transmit power over time.",
+      "file": "plots\\power\\mobile_terminal_transmit_power_over_time.png",
+      "files_html": [],
+      "files_png": [
+        "power\\mobile_terminal_transmit_power_over_time.png"
+      ],
+      "format": "png",
+      "id": "mobile_terminal_transmit_power_over_time",
+      "kind": "time_series",
+      "primary_html": null,
+      "primary_png": "power/mobile_terminal_transmit_power_over_time.png",
+      "title": "Mobile terminal transmit power over time"
+    },
+    {
+      "category": "Outage",
+      "description": "Outage target minus outage estimate.",
+      "file": "plots\\outage\\outage_margin_over_time.png",
+      "files_html": [],
+      "files_png": [
+        "outage\\outage_margin_over_time.png"
+      ],
+      "format": "png",
+      "id": "outage_margin_over_time",
+      "kind": "time_series",
+      "primary_html": null,
+      "primary_png": "outage/outage_margin_over_time.png",
+      "title": "Outage margin over time"
+    },
+    {
+      "category": "Outage",
+      "description": "UL required energy threshold statistics over time.",
+      "file": "plots\\outage\\required_energy_threshold_over_time.png",
+      "files_html": [],
+      "files_png": [
+        "outage\\required_energy_threshold_over_time.png"
+      ],
+      "format": "png",
+      "id": "required_energy_threshold_over_time",
+      "kind": "time_series",
+      "primary_html": null,
+      "primary_png": "outage/required_energy_threshold_over_time.png",
+      "title": "Required energy threshold over time"
+    },
+    {
+      "category": "Channels",
+      "description": "Macro and mean pico uplink channel gain.",
+      "file": "plots\\channels\\uplink_channel_gain_over_time.png",
+      "files_html": [],
+      "files_png": [
+        "channels\\uplink_channel_gain_over_time.png"
+      ],
+      "format": "png",
+      "id": "uplink_channel_gain_over_time",
+      "kind": "time_series",
+      "primary_html": null,
+      "primary_png": "channels/uplink_channel_gain_over_time.png",
+      "title": "Uplink channel gain over time"
+    },
+    {
+      "category": "Throughput",
+      "description": "UL throughput over time.",
+      "file": "plots\\throughput\\uplink_throughput_over_time.png",
+      "files_html": [],
+      "files_png": [
+        "throughput\\uplink_throughput_over_time.png"
+      ],
+      "format": "png",
+      "id": "uplink_throughput_over_time",
+      "kind": "time_series",
+      "primary_html": null,
+      "primary_png": "throughput/uplink_throughput_over_time.png",
+      "title": "Uplink throughput over time"
+    },
+    {
+      "category": "Load",
+      "description": "UL users over time.",
+      "file": "plots\\load\\uplink_users_per_base_station_over_time.png",
+      "files_html": [],
+      "files_png": [
+        "load\\uplink_users_per_base_station_over_time.png"
+      ],
+      "format": "png",
+      "id": "uplink_users_per_base_station_over_time",
+      "kind": "time_series",
+      "primary_html": null,
+      "primary_png": "load/uplink_users_per_base_station_over_time.png",
+      "title": "Uplink users per base station over time"
+    },
+    {
+      "category": "Optimizer",
+      "description": "Optimizer diagnostic plot.",
+      "file": "plots\\optimizer\\best_feasible_objective_value_vs_trial.png",
+      "files_html": [],
+      "files_png": [
+        "optimizer\\best_feasible_objective_value_vs_trial.png"
+      ],
+      "format": "png",
+      "id": "best_feasible_objective_value_vs_trial",
+      "kind": "optimizer",
+      "primary_html": null,
+      "primary_png": "optimizer\\best_feasible_objective_value_vs_trial.png",
+      "title": "Best feasible objective value vs trial"
+    },
+    {
+      "category": "Optimizer",
+      "description": "Optimizer diagnostic plot.",
+      "file": "plots\\optimizer\\feasibility_vs_trial.png",
+      "files_html": [],
+      "files_png": [
+        "optimizer\\feasibility_vs_trial.png"
+      ],
+      "format": "png",
+      "id": "feasibility_vs_trial",
+      "kind": "optimizer",
+      "primary_html": null,
+      "primary_png": "optimizer\\feasibility_vs_trial.png",
+      "title": "Feasibility vs trial"
+    },
+    {
+      "category": "Optimizer",
+      "description": "Optimizer diagnostic plot.",
+      "file": "plots\\optimizer\\penalized_score_vs_trial.png",
+      "files_html": [],
+      "files_png": [
+        "optimizer\\penalized_score_vs_trial.png"
+      ],
+      "format": "png",
+      "id": "penalized_score_vs_trial",
+      "kind": "optimizer",
+      "primary_html": null,
+      "primary_png": "optimizer\\penalized_score_vs_trial.png",
+      "title": "Penalized score vs trial"
+    },
+    {
+      "category": "Optimizer",
+      "description": "Optimizer diagnostic plot.",
+      "file": "plots\\optimizer\\total_cost_vs_outage_estimate.png",
+      "files_html": [],
+      "files_png": [
+        "optimizer\\total_cost_vs_outage_estimate.png"
+      ],
+      "format": "png",
+      "id": "total_cost_vs_outage_estimate",
+      "kind": "optimizer",
+      "primary_html": null,
+      "primary_png": "optimizer\\total_cost_vs_outage_estimate.png",
+      "title": "Total cost vs outage estimate"
+    },
+    {
+      "category": "Optimizer",
+      "description": "Optimizer diagnostic plot.",
+      "file": "plots\\optimizer\\violation_rates_vs_trial.png",
+      "files_html": [],
+      "files_png": [
+        "optimizer\\violation_rates_vs_trial.png"
+      ],
+      "format": "png",
+      "id": "violation_rates_vs_trial",
+      "kind": "optimizer",
+      "primary_html": null,
+      "primary_png": "optimizer\\violation_rates_vs_trial.png",
+      "title": "Violation rates vs trial"
+    },
+    {
+      "category": "Optimizer",
+      "description": "Optimizer diagnostic plot.",
+      "file": "plots\\optimizer\\pareto_frontier_outage_vs_cost.png",
+      "files_html": [],
+      "files_png": [
+        "optimizer\\pareto_frontier_outage_vs_cost.png"
+      ],
+      "format": "png",
+      "id": "pareto_frontier_outage_vs_cost",
+      "kind": "optimizer",
+      "primary_html": null,
+      "primary_png": "optimizer\\pareto_frontier_outage_vs_cost.png",
+      "title": "Pareto frontier outage vs cost"
+    }
+  ],
+  "plots_dir": "plots",
+  "run_dir": "D:\\personal projects\\sir_mohsin_thesis\\thesis_simulator_v5\\runs\\2026-02-25\\07-39-26_run_0001",
+  "schema_version": "4.0"
+}

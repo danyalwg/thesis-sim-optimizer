@@ -1,0 +1,111 @@
+{
+  "__comment__": [
+    "Physically Infeasible Case (Intentional)",
+    "Purpose: Negative control. This is meant to remain infeasible to validate diagnostics.",
+    "Design:",
+    "  - Extreme RDL_min and RUL_min combined with low caps and poor channel conditions.",
+    "Expected outcome:",
+    "  - No feasible trials, persistent DL and UL violations, clear infeasibility reporting.",
+    "Note:",
+    "  - This preset is 'fixed' only in the sense that it is clean, consistent, and intentionally infeasible."
+  ],
+  "preset": "Physically Infeasible Case (Intentional)",
+  "mode": "optimize",
+
+  "optimizer_trials": 250,
+  "optimizer_stop_early": false,
+  "optimizer_tol": 1e-06,
+  "optimizer_w_dl": 200000.0,
+  "optimizer_w_ul": 200000.0,
+  "optimizer_w_out": 200000.0,
+
+  "J": 24,
+  "I": 60,
+  "kappa": 60.0,
+  "solar_units": "W",
+  "mt_harvest_units": "J_per_step",
+
+  "S_pico": 3,
+
+  "B_DL_macro": 5000000.0,
+  "B_UL_macro": 5000000.0,
+  "B_DL_pico": 2000000.0,
+  "B_UL_pico": 2000000.0,
+
+  "N0": 2e-20,
+  "ch_gain_mean_macro": 2e-14,
+  "ch_gain_mean_pico": 6e-14,
+
+  "RDL_min": 50000000.0,
+  "RUL_min": 20000000.0,
+  "zeta": 0.10,
+
+  "P_support_macro": 120.0,
+  "Delta_macro": 4.0,
+  "P_idle_macro": 15.0,
+
+  "P_support_pico": 60.0,
+  "Delta_pico": 3.0,
+  "P_idle_pico": 8.0,
+
+  "theta": 0.7,
+  "alpha_m": 0.3,
+  "beta_m": 1e-08,
+
+  "mt_E_init_mean": 40000.0,
+  "mt_E_init_std": 5000.0,
+  "mt_E_max": 60000.0,
+  "mt_Emin": 5000.0,
+
+  "mt_harvest_mean": 0.0,
+  "mt_harvest_std": 0.0,
+
+  "x": 0.8,
+  "y": 0.2,
+  "a": 2.0,
+  "b": 0.7,
+  "L_bar": 1000.0,
+
+  "users_mean_macro_dl": 20.0,
+  "users_mean_macro_ul": 15.0,
+  "users_mean_pico_dl": 10.0,
+  "users_mean_pico_ul": 8.0,
+
+  "policy_bs": "threshold_uniform",
+  "policy_mt": "threshold_uniform",
+
+  "Pbs_min": 1.0,
+  "Pbs_max": 8.0,
+  "Pmt_min": 0.01,
+  "Pmt_max": 0.2,
+
+  "bs_batt_init": 200.0,
+  "bs_batt_max": 2000.0,
+
+  "bs_batt_charge_limit_W": 300.0,
+  "bs_batt_discharge_limit_W": 300.0,
+
+  "solar_mean": 0.5,
+  "solar_std": 0.2,
+
+  "grid_cost": 1.0,
+  "solar_cost": 0.2,
+  "batt_cost": 0.1,
+
+  "grid_charge_enable": false,
+  "grid_charge_price_threshold": 1000000000.0,
+  "grid_charge_target_soc_frac": 0.8,
+  "grid_charge_max_W": 0.0,
+  "grid_tariff_24": null,
+
+  "mu_charge": 0.9,
+  "phi_discharge": 0.9,
+
+  "optimizer_stage2_enable": true,
+  "optimizer_stage2_top_k": 6,
+  "optimizer_stage2_trials": 25,
+  "optimizer_stage2_shrink": 0.25,
+
+  "export_svg": false,
+  "seed": 5
+}

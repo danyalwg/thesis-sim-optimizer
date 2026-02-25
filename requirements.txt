@@ -1,0 +1,5 @@
+numpy
+matplotlib
+PyQt6
+PyQt6-WebEngine
+markdown

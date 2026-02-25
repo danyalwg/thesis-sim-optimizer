@@ -1,0 +1,86 @@
+{
+  "artifacts": [
+    {
+      "bytes": 7564,
+      "description": "Markdown report summarizing objective, constraints, feasibility, and diagnostics.",
+      "exists": true,
+      "kind": "markdown",
+      "modified_at": "2026-02-25T13:58:03",
+      "path": "report.md",
+      "title": "Run report",
+      "viewer": "markdown"
+    },
+    {
+      "bytes": 1549,
+      "description": "Key metrics, feasibility, penalties, and diagnosis.",
+      "exists": true,
+      "kind": "json",
+      "modified_at": "2026-02-25T13:58:02",
+      "path": "summary.json",
+      "title": "Summary",
+      "viewer": "json"
+    },
+    {
+      "bytes": 4465,
+      "description": "Exact parameters used.",
+      "exists": true,
+      "kind": "json",
+      "modified_at": "2026-02-25T13:58:02",
+      "path": "params.json",
+      "title": "Parameters",
+      "viewer": "json"
+    },
+    {
+      "bytes": 3089,
+      "description": "Validation outputs.",
+      "exists": true,
+      "kind": "json",
+      "modified_at": "2026-02-25T13:58:02",
+      "path": "preflight.json",
+      "title": "Preflight checks",
+      "viewer": "json"
+    },
+    {
+      "bytes": 12582,
+      "description": "Run metadata (including optimizer).",
+      "exists": true,
+      "kind": "json",
+      "modified_at": "2026-02-25T13:58:02",
+      "path": "meta.json",
+      "title": "Meta",
+      "viewer": "json"
+    },
+    {
+      "bytes": 114,
+      "description": "Plot registry used by the GUI plot viewer.",
+      "exists": true,
+      "kind": "json",
+      "modified_at": "2026-02-25T13:58:03",
+      "path": "plots.json",
+      "title": "Plots manifest",
+      "viewer": "json"
+    },
+    {
+      "bytes": 10009662,
+      "description": "Full-fidelity arrays.",
+      "exists": true,
+      "kind": "npz",
+      "modified_at": "2026-02-25T13:58:03",
+      "path": "timeseries.npz",
+      "title": "Timeseries NPZ",
+      "viewer": "npz"
+    },
+    {
+      "description": "Folder containing saved plot images and/or interactive HTML.",
+      "exists": true,
+      "kind": "folder",
+      "path": "plots",
+      "title": "Plots directory",
+      "viewer": "folder"
+    }
+  ],
+  "generated_at": "2026-02-25T13:58:03",
+  "run_dir": "D:\\personal projects\\sir_mohsin_thesis\\thesis_simulator_v5\\runs\\2026-02-25\\13-58-02_run_0003",
+  "save_level": "standard",
+  "schema_version": "2.8.0"
+}

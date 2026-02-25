@@ -1,0 +1,110 @@
+{
+  "__comment__": [
+    "UL Stress Scenario (Fixed)",
+    "Purpose: Make UL the bottleneck while still being feasible.",
+    "Fixes:",
+    "  - Increased MT harvest so outage is not impossible under corrected MT energy model.",
+    "  - Kept higher RUL_min and higher UL user load.",
+    "Expected outcome:",
+    "  - UL binds more often than DL, outage should be near the target if feasible."
+  ],
+  "preset": "UL Stress Scenario (Fixed)",
+  "mode": "optimize",
+
+  "optimizer_trials": 800,
+  "optimizer_stop_early": true,
+  "optimizer_tol": 1e-06,
+  "optimizer_w_dl": 120000.0,
+  "optimizer_w_ul": 350000.0,
+  "optimizer_w_out": 450000.0,
+
+  "J": 24,
+  "I": 60,
+  "kappa": 60.0,
+  "solar_units": "W",
+  "mt_harvest_units": "J_per_step",
+
+  "S_pico": 3,
+
+  "B_DL_macro": 10000000.0,
+  "B_UL_macro": 16000000.0,
+  "B_DL_pico": 5000000.0,
+  "B_UL_pico": 9000000.0,
+
+  "N0": 4e-21,
+  "ch_gain_mean_macro": 1.6e-13,
+  "ch_gain_mean_pico": 4.8e-13,
+
+  "RDL_min": 1000000.0,
+  "RUL_min": 800000.0,
+  "zeta": 0.18,
+
+  "P_support_macro": 120.0,
+  "Delta_macro": 4.0,
+  "P_idle_macro": 15.0,
+
+  "P_support_pico": 60.0,
+  "Delta_pico": 3.0,
+  "P_idle_pico": 8.0,
+
+  "theta": 0.7,
+  "alpha_m": 0.3,
+  "beta_m": 1e-08,
+
+  "mt_E_init_mean": 90000.0,
+  "mt_E_init_std": 9000.0,
+  "mt_E_max": 160000.0,
+  "mt_Emin": 9000.0,
+
+  "mt_harvest_mean": 125.0,
+  "mt_harvest_std": 40.0,
+
+  "x": 0.8,
+  "y": 0.2,
+  "a": 2.0,
+  "b": 0.7,
+  "L_bar": 1000.0,
+
+  "users_mean_macro_dl": 14.0,
+  "users_mean_macro_ul": 18.0,
+  "users_mean_pico_dl": 6.0,
+  "users_mean_pico_ul": 8.0,
+
+  "policy_bs": "threshold_uniform",
+  "policy_mt": "channel_inversion_like",
+
+  "Pbs_min": 1.0,
+  "Pbs_max": 40.0,
+  "Pmt_min": 0.01,
+  "Pmt_max": 1.6,
+
+  "bs_batt_init": 8000.0,
+  "bs_batt_max": 16000.0,
+
+  "bs_batt_charge_limit_W": 300.0,
+  "bs_batt_discharge_limit_W": 300.0,
+
+  "solar_mean": 6.0,
+  "solar_std": 2.0,
+
+  "grid_cost": 1.0,
+  "solar_cost": 0.2,
+  "batt_cost": 0.1,
+
+  "grid_charge_enable": false,
+  "grid_charge_price_threshold": 1000000000.0,
+  "grid_charge_target_soc_frac": 0.8,
+  "grid_charge_max_W": 0.0,
+  "grid_tariff_24": null,
+
+  "mu_charge": 0.9,
+  "phi_discharge": 0.9,
+
+  "optimizer_stage2_enable": true,
+  "optimizer_stage2_top_k": 8,
+  "optimizer_stage2_trials": 35,
+  "optimizer_stage2_shrink": 0.25,
+
+  "export_svg": false,
+  "seed": 4
+}

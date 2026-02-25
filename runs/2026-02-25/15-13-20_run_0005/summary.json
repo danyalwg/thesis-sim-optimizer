@@ -1,0 +1,85 @@
+{
+  "active_fraction_mean": null,
+  "active_fraction_std": null,
+  "active_fraction_unique_values": [
+    1.0
+  ],
+  "avg_outage_proxy": 1.0,
+  "diagnosis": {
+    "fail_reasons": [
+      {
+        "constraint": "downlink violation rate near zero",
+        "excess": 1.0,
+        "limit": 0.0,
+        "value": 1.0
+      },
+      {
+        "constraint": "uplink violation rate near zero",
+        "excess": 1.0,
+        "limit": 0.0,
+        "value": 1.0
+      },
+      {
+        "constraint": "avg_outage_proxy <= outage target",
+        "excess": 0.9,
+        "limit": 0.1,
+        "value": 1.0
+      }
+    ],
+    "suggested_fixes": [
+      "Relax outage target or increase mobile terminal energy budget.",
+      "Increase mt_E_init_mean and/or mt_E_max (mobile terminal battery capacity).",
+      "Enable mobile terminal harvesting (mt_harvest_mean > 0) if scenario supports it.",
+      "Reduce minimum uplink throughput requirement or reduce uplink user load.",
+      "Increase uplink bandwidth or increase mobile terminal maximum transmit power if physically allowed.",
+      "Reduce minimum uplink throughput requirement or increase uplink bandwidth.",
+      "Increase mobile terminal maximum transmit power or improve channel gains.",
+      "Reduce uplink user load.",
+      "Reduce minimum downlink throughput requirement or increase downlink bandwidth.",
+      "Increase base station maximum transmit power or improve channel gains."
+    ]
+  },
+  "dl_any_violation_rate": 0.0,
+  "dl_violation_count": null,
+  "dl_violation_rate": 1.0,
+  "energy_constraint_binding_rate_bs": 1.0,
+  "energy_constraint_binding_rate_mt": 0.40069444444444446,
+  "feasible": false,
+  "feasible_dl": null,
+  "feasible_infeasible_frac": null,
+  "feasible_outage": null,
+  "feasible_ul": null,
+  "infeasible_fraction": 0.0,
+  "near_feasible_distance": null,
+  "notes": null,
+  "numerical_warning": false,
+  "objective": 34765397.961214796,
+  "objective_value": 34765397.961214796,
+  "outage_event_count": null,
+  "outage_excess": 0.9,
+  "outage_mean": 1.0,
+  "pd_est_max": 0.0,
+  "pd_est_mean": 1.0,
+  "pd_est_unique_values": null,
+  "penalized": 34765397.961214796,
+  "penalized_score": 34765397.961214796,
+  "penalty_dl": 0.0,
+  "penalty_energy": 0.0,
+  "penalty_infeasible": null,
+  "penalty_lambda": 0.0,
+  "penalty_outage": 0.0,
+  "penalty_total": 0.0,
+  "penalty_ul": 0.0,
+  "power_clip_rate_bs_max": 1.0,
+  "power_clip_rate_bs_min": 0.0,
+  "power_clip_rate_mt_max": 1.0,
+  "power_clip_rate_mt_min": 0.0,
+  "raw_objective": 34765397.961214796,
+  "save_level": "standard",
+  "total_cost": 34765397.961214796,
+  "ul_any_violation_rate": 0.0,
+  "ul_violation_count": null,
+  "ul_violation_rate": 1.0,
+  "zero_user_dl_fraction": 0.0,
+  "zero_user_ul_fraction": 0.0
+}
